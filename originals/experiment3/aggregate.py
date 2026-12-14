@@ -1,0 +1,6 @@
+import pandas as p,glob
+x=p.concat([p.read_csv(f,dtype={'K':str}) for f in glob.glob('runs/*.csv')]); b=p.read_csv('../lpg_exp1/summary.csv',dtype={'K':str}); b=b[(b.g==.05)&(b.alpha==1)].assign(profile='C',implementation='original'); x=p.concat([x,b],ignore_index=True); keys=['profile','d','K','rep']; assert len(x)==1980 and not x.duplicated(keys+['tier']).any() and (x.groupby(keys).size()==5).all() and not x.isna().any().any(); assert len(x.groupby(keys))==396; x.to_csv('../LPG_experiment3_complete.csv',index=False)
+y=x.groupby(keys).agg(purchases=('purchases','sum'),gini=('late_gini','mean')).groupby(level=[0,1,2]).mean(); z=x.groupby(['profile','d','K','tier']).rmst.mean().unstack(); rows=[]
+for (a,d),v in y.groupby(level=[0,1]):
+ v=v.droplevel([0,1]); r=z.loc[a,d]; base=v.loc['Unlimited','purchases']; k=v.purchases.idxmax(); joint=r.gt(r.loc['Unlimited']).all(axis=1)&v.purchases.gt(base); rows.append(dict(profile=a,d=d,best_K=k,unlimited=base,best=v.loc[k,'purchases'],gain=100*(v.loc[k,'purchases']/base-1),joint_count=joint.sum(),joint_K=','.join(joint[joint].index),best_joint=joint.loc[k],gini_unlimited=v.loc['Unlimited','gini'],gini_best=v.loc[k,'gini']))
+s=p.DataFrame(rows);s.to_csv('../LPG_experiment3_summary.csv',index=False);print(s.to_string(index=False));print('all runs',len(x.groupby(keys)))

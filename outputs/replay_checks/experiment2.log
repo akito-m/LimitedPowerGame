@@ -1,0 +1,2 @@
+experiment2 (np.float64(0.05), np.float64(10.0), np.float64(0.01), np.int64(3), '20', np.int64(0)) matches archive
+experiment2 (np.float64(0.05), np.float64(1.0), np.float64(0.05), np.int64(3), '1', np.int64(0)) matches archive

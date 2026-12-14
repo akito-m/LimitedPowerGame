@@ -1,0 +1,5 @@
+Varied factors,Combinations,Best K,Gain (%),Joint improvement exists,Joint improvement at best K
+"g, alpha",25,2--6,6.6--532.7,21/25,20/25
+"lambda, alpha",20,2--8,4.9--164.3,16/20,16/20
+"Profile, d",12,2--4,35.8--145.7,12/12,12/12
+"E, alpha",20,3--8,0.07--91.7,16/20,15/20

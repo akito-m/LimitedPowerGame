@@ -1,0 +1,7 @@
+Group,Description,Profile A,Profile B,Profile C,Entry share (d=3)
+1,Highest-resource,1.0,1.0,1.0,0.83%
+2,High-resource,0.5,0.8,0.8,2.48%
+3,Middle-resource,0.25,0.4,0.6,7.44%
+4,Low-resource,0.125,0.2,0.4,22.31%
+5,Lowest-resource,0.0625,0.1,0.2,66.94%
+,Highest-to-lowest resource ratio,16.0,10.0,5.0,--
