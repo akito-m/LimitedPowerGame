@@ -1,5 +1,0 @@
-{'series': 1, 'profile': 'C', 'd': 3, 'E': 100, 'g': 0.005, 'alpha': 1, 'lam': 0.1, 'K': '2', 'rep': 0, 'counts_exact': True, 'all_close': True, 'saved_rows': 5, 'saved_close': True, 'max_population': 21561}
-{'series': 3, 'profile': 'A', 'd': 1.5, 'E': 100, 'g': 0.05, 'alpha': 1, 'lam': 0.1, 'K': '3', 'rep': 0, 'counts_exact': True, 'all_close': True, 'saved_rows': 5, 'saved_close': True, 'max_population': 12112}
-{'series': 2, 'profile': 'C', 'd': 3, 'E': 100, 'g': 0.05, 'alpha': 10, 'lam': 0.01, 'K': '20', 'rep': 0, 'counts_exact': True, 'all_close': True, 'saved_rows': 5, 'saved_close': True, 'max_population': 33364}
-{'series': 4, 'profile': 'C', 'd': 3, 'E': 200, 'g': 0.05, 'alpha': 1, 'lam': 0.1, 'K': '3', 'rep': 0, 'counts_exact': True, 'all_close': True, 'saved_rows': 5, 'saved_close': True, 'max_population': 15957}
-{'series': 1, 'profile': 'C', 'd': 3, 'E': 100, 'g': 0.005, 'alpha': 1, 'lam': 0.1, 'K': 'Unlimited', 'rep': 0, 'counts_exact': True, 'all_close': True, 'saved_rows': 5, 'saved_close': True, 'max_population': 2780}

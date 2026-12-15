@@ -1,1 +1,0 @@
-Five completed 1000-turn comparisons; sixth timed out. Individual oracle uses coupled exit counts, not independent random trajectories. long.py requires exp1.csv extracted from LPG_experiment1.zip and experiment2–4 complete CSV files in parent directory. Original input data unchanged. Python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]; NumPy 2.3.5

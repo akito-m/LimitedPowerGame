@@ -1,0 +1,137 @@
+location,source,printed,computed,decimals,status
+5.4 reference revenue,LPG_AD/batch_*.csv,210806.0,210806.4,0,PASS
+5.4 reference revenue,LPG_AD/batch_*.csv,278714.0,278713.76,0,PASS
+5.4 reference revenue,LPG_AD/batch_*.csv,157894.0,157893.91999999998,0,PASS
+5.4 reference revenue,LPG_AD/batch_*.csv,32.2,32.213139639024256,1,PASS
+5.4 reference revenue,LPG_AD/batch_*.csv,76.5,76.5196278615415,1,PASS
+5.3 reference RMST,LPG_AD/batch_*.csv,44.03,44.03351179169089,2,PASS
+5.3 reference RMST,LPG_AD/batch_*.csv,48.16,48.16024962509927,2,PASS
+5.3 reference RMST,LPG_AD/batch_*.csv,48.82,48.81556161419603,2,PASS
+5.4 group revenue,LPG_AD/batch_*.csv,57599.0,57599.0,0,PASS
+5.4 group revenue,LPG_AD/batch_*.csv,62378.0,62378.2,0,PASS
+5.4 group revenue,LPG_AD/batch_*.csv,8.3,8.297366273720025,1,PASS
+5.4 group revenue,LPG_AD/batch_*.csv,7.0,7.03782329338086,1,PASS
+5.4 group revenue,LPG_AD/batch_*.csv,28.6,28.58906604527108,1,PASS
+5.4 group revenue,LPG_AD/batch_*.csv,32.8,32.79656284679599,1,PASS
+5.3 group RMST optimum,LPG_AD/batch_*.csv,8.0,8.0,0,PASS
+5.3 group RMST optimum,LPG_AD/batch_*.csv,6.0,6.0,0,PASS
+5.3 group RMST optimum,LPG_AD/batch_*.csv,5.0,5.0,0,PASS
+5.3 group RMST optimum,LPG_AD/batch_*.csv,3.0,3.0,0,PASS
+5.3 group RMST optimum,LPG_AD/batch_*.csv,2.0,2.0,0,PASS
+5.2 inequality,LPG_RQ1_analysis/rq1_reference.csv,77.46,77.46449198746754,2,PASS
+5.2 inequality,LPG_RQ1_analysis/rq1_reference.csv,4.9,4.90196555171837,2,PASS
+5.2 inequality,LPG_RQ1_analysis/rq1_reference.csv,0.517,0.5169720572019731,4,PASS
+5.2 inequality,LPG_RQ1_analysis/rq1_reference.csv,0.1252,0.12523484831360773,4,PASS
+5.2 inequality,LPG_RQ1_analysis/rq1_reference.csv,0.5408,0.5408400643140086,4,PASS
+5.2 inequality,LPG_RQ1_analysis/rq1_reference.csv,0.4744,0.47441622346051304,4,PASS
+5.2 inequality,LPG_RQ1_analysis/rq1_reference.csv,0.1201,0.12012335412763894,4,PASS
+5.2 inequality,LPG_RQ1_analysis/rq1_reference.csv,0.1348,0.13480831941176022,4,PASS
+5.2 Gini reduction,LPG_RQ1_analysis/rq1_reference.csv,76.0,75.7753157895185,0,PASS
+Table 4 0.06/0.005,LPG_AD/batch_*.csv,31.66,31.659358822337126,2,PASS
+Abstract joint 0.06/0.005,LPG_AD/batch_*.csv,1.0,1.0,0,PASS
+Table 4 0.06/0.01,LPG_AD/batch_*.csv,29.55,29.550486560756095,2,PASS
+Abstract joint 0.06/0.01,LPG_AD/batch_*.csv,1.0,1.0,0,PASS
+Table 4 0.06/0.02,LPG_AD/batch_*.csv,25.13,25.132242109478153,2,PASS
+Abstract joint 0.06/0.02,LPG_AD/batch_*.csv,1.0,1.0,0,PASS
+Table 4 0.1/0.005,LPG_AD/batch_*.csv,33.69,33.68636727915262,2,PASS
+Abstract joint 0.1/0.005,LPG_AD/batch_*.csv,1.0,1.0,0,PASS
+Table 4 0.1/0.01,LPG_AD/batch_*.csv,32.21,32.213139639024256,2,PASS
+Abstract joint 0.1/0.01,LPG_AD/batch_*.csv,1.0,1.0,0,PASS
+Table 4 0.1/0.02,LPG_AD/batch_*.csv,29.16,29.161029288595095,2,PASS
+Abstract joint 0.1/0.02,LPG_AD/batch_*.csv,1.0,1.0,0,PASS
+Table 4 0.15/0.005,LPG_AD/batch_*.csv,27.18,27.181032679098482,2,PASS
+Abstract joint 0.15/0.005,LPG_AD/batch_*.csv,1.0,1.0,0,PASS
+Table 4 0.15/0.01,LPG_AD/batch_*.csv,26.32,26.32461685340086,2,PASS
+Abstract joint 0.15/0.01,LPG_AD/batch_*.csv,1.0,1.0,0,PASS
+Table 4 0.15/0.02,LPG_AD/batch_*.csv,23.54,23.535859215692632,2,PASS
+Abstract joint 0.15/0.02,LPG_AD/batch_*.csv,1.0,1.0,0,PASS
+Table 3 Unlimited G1,LPG_population/turns.csv,375.1,375.058,1,PASS
+Table 3 Unlimited G2,LPG_population/turns.csv,435.9,435.894,1,PASS
+Table 3 Unlimited G3,LPG_population/turns.csv,496.6,496.574,1,PASS
+Table 3 Unlimited G4,LPG_population/turns.csv,451.2,451.15,1,PASS
+Table 3 Unlimited G5,LPG_population/turns.csv,405.4,405.388,1,PASS
+Table 3 5 G1,LPG_population/turns.csv,423.1,423.08,1,PASS
+Table 3 5 G2,LPG_population/turns.csv,569.9,569.91,1,PASS
+Table 3 5 G3,LPG_population/turns.csv,763.1,763.088,1,PASS
+Table 3 5 G4,LPG_population/turns.csv,886.8,886.816,1,PASS
+Table 3 5 G5,LPG_population/turns.csv,689.1,689.052,1,PASS
+5.3 population,LPG_population/turns.csv,54.0,53.96707306253423,0,PASS
+5.3 population,LPG_population/turns.csv,731.65,731.646110664447,2,PASS
+5.3 population,LPG_population/turns.csv,266.87,266.8714257337662,2,PASS
+5.3 population,LPG_population/turns.csv,1.89,1.8873990757630892,2,PASS
+5.3 population,LPG_population/turns.csv,1.59,1.5892123795552202,2,PASS
+5.3 decomposition,LPG_population/matched_decomposition.csv,295.71,295.70727650063037,2,PASS
+5.3 decomposition,LPG_population/matched_decomposition.csv,-478.6,-478.59864137822933,2,PASS
+5.3 decomposition,LPG_population/matched_decomposition.csv,62.0,61.786066849056795,0,PASS
+5.3 age,LPG_age_analysis/age_analysis.csv,1.15,1.1462218018032262,2,PASS
+5.3 age,LPG_age_analysis/age_analysis.csv,6.49,6.492731453994602,2,PASS
+5.3 age,LPG_age_analysis/age_analysis.csv,70.2,70.21980051884307,1,PASS
+5.3 age,LPG_age_analysis/age_analysis.csv,52.5,52.53643867437645,1,PASS
+5.5 long,LPG_long/summary.csv,6.0,6.0,0,PASS
+5.5 long,LPG_long/summary.csv,58.3,58.34654550594494,1,PASS
+5.5 long,LPG_long/summary.csv,18.2,18.21579096356174,1,PASS
+5.5 long,LPG_long/summary.csv,74.91,74.91435537832778,2,PASS
+5.5 long,LPG_long/summary.csv,65.88,65.87543356931891,2,PASS
+5.5 RMST optimum,LPG_long/summary.csv,6.0,6.0,0,PASS
+5.5 RMST optimum,LPG_long/summary.csv,8.0,8.0,0,PASS
+5.5 RMST optimum,LPG_long/summary.csv,10.0,10.0,0,PASS
+5.5 survival,LPG_long/survival.csv,59.6,59.607364839464594,1,PASS
+5.5 survival,LPG_long/survival.csv,29.6,29.574672390107924,1,PASS
+5.5 survival,LPG_long/survival.csv,0.35,0.35135373387010793,2,PASS
+5.5 survival,LPG_long/survival.csv,4.13,4.1326238943811395,2,PASS
+Table 5 d=1,LPG_d_pilot/combined.csv,32.3,32.340099289592274,1,PASS
+Table 5 d=1,LPG_d_pilot/combined.csv,39.9,39.90024862699091,1,PASS
+Table 5 d=1.25,LPG_d_pilot/combined.csv,30.9,30.911855303688473,1,PASS
+Table 5 d=1.25,LPG_d_pilot/combined.csv,36.2,36.1507992623813,1,PASS
+Table 5 d=1.5,LPG_d_pilot/combined.csv,27.6,27.56373874811866,1,PASS
+Table 5 d=1.5,LPG_d_pilot/combined.csv,32.1,32.12113122156089,1,PASS
+Table 5 d=2,LPG_d_pilot/combined.csv,23.8,23.811712102417147,1,PASS
+Table 5 d=2,LPG_d_pilot/combined.csv,28.2,28.208789772910148,1,PASS
+Table 5 d=3,LPG_d_pilot/combined.csv,21.0,21.02739930493027,1,PASS
+Table 5 d=3,LPG_d_pilot/combined.csv,25.4,25.36897760900605,1,PASS
+Table 6 beta=0,beta_audit.csv,23.5,23.535859215692657,1,PASS
+Table 6 beta=0,beta_audit.csv,33.7,33.68636727915264,1,PASS
+Table 6 beta=0,beta_audit.csv,9.0,9.0,0,PASS
+Table 6 beta=0,beta_audit.csv,9.0,9.0,0,PASS
+Table 6 beta=0,beta_audit.csv,9.0,9.0,0,PASS
+Table 6 beta=0.5,beta_audit.csv,18.9,18.882742853482128,1,PASS
+Table 6 beta=0.5,beta_audit.csv,27.5,27.53065272598043,1,PASS
+Table 6 beta=0.5,beta_audit.csv,6.0,6.0,0,PASS
+Table 6 beta=0.5,beta_audit.csv,9.0,9.0,0,PASS
+Table 6 beta=0.5,beta_audit.csv,9.0,9.0,0,PASS
+Table 6 beta=1,beta_audit.csv,15.2,15.162442389069476,1,PASS
+Table 6 beta=1,beta_audit.csv,23.2,23.24682095414365,1,PASS
+Table 6 beta=1,beta_audit.csv,3.0,3.0,0,PASS
+Table 6 beta=1,beta_audit.csv,8.0,8.0,0,PASS
+Table 6 beta=1,beta_audit.csv,9.0,9.0,0,PASS
+5.6 extended,extended_audit.csv,1.54,1.5426742692298934,2,PASS
+5.6 extended,extended_audit.csv,5.57,5.571417240735821,2,PASS
+5.6 extended,extended_audit.csv,1.0,1.0,0,PASS
+Table 7 5 G1 age 15,reference/empirical_survival_summary.csv,63.0,62.99681774309207,1,PASS
+Table 7 5 G1 age 30,reference/empirical_survival_summary.csv,53.1,53.08803756833921,1,PASS
+Table 7 5 G1 age 72,reference/empirical_survival_summary.csv,33.1,33.10067720632725,1,PASS
+Table 7 5 G2-G5 age 15,reference/empirical_survival_summary.csv,37.5,37.46103655276693,1,PASS
+Table 7 5 G2-G5 age 30,reference/empirical_survival_summary.csv,28.2,28.171754559125116,1,PASS
+Table 7 5 G2-G5 age 72,reference/empirical_survival_summary.csv,16.3,16.25664829981286,1,PASS
+Table 7 Unlimited G1 age 15,reference/empirical_survival_summary.csv,32.9,32.8585895987234,1,PASS
+Table 7 Unlimited G1 age 30,reference/empirical_survival_summary.csv,26.5,26.5442366097338,1,PASS
+Table 7 Unlimited G1 age 72,reference/empirical_survival_summary.csv,20.8,20.77302824738787,1,PASS
+Table 7 Unlimited G2-G5 age 15,reference/empirical_survival_summary.csv,26.2,26.205827002832688,1,PASS
+Table 7 Unlimited G2-G5 age 30,reference/empirical_survival_summary.csv,9.7,9.67639029140225,1,PASS
+Table 7 Unlimited G2-G5 age 72,reference/empirical_survival_summary.csv,4.4,4.4281033124272495,1,PASS
+5.3 RMST decomposition,LPG_age_analysis/age_rmst_effect.csv,12.02,12.017511343559354,2,PASS
+5.3 RMST decomposition,LPG_age_analysis/age_rmst_effect.csv,-7.89,-7.890773510150968,2,PASS
+5.3 RMST decomposition,LPG_age_analysis/age_rmst_effect.csv,4.13,4.1267378334083835,2,PASS
+5.4 matched wins,LPG_AD/batch_*.csv,45.0,45.0,0,PASS
+5.4 G1 revenue gain range,reference/rq3_summary.csv,3.4,3.4318065556998345,1,PASS
+5.4 G1 revenue gain range,reference/rq3_summary.csv,10.8,10.790262886029222,1,PASS
+5.4 G1 revenue gain range,reference/rq3_summary.csv,7.0,7.0,0,PASS
+5.4 G1 revenue gain range,reference/rq3_summary.csv,2.0,2.0,0,PASS
+5.3 G1 RMST gain range,LPG_AD/summary.csv,6.8,6.776098649938134,1,PASS
+5.3 G1 RMST gain range,LPG_AD/summary.csv,13.4,13.412932741867944,1,PASS
+5.4 independent joint,reference/independent_replication_summary.csv,9.0,9.0,0,PASS
+Table 2 entry share,Eq. 39,7.58,7.5829383886255926,2,PASS
+Table 2 entry share,Eq. 39,11.37,11.374407582938389,2,PASS
+Table 2 entry share,Eq. 39,17.06,17.061611374407583,2,PASS
+Table 2 entry share,Eq. 39,25.59,25.592417061611375,2,PASS
+Table 2 entry share,Eq. 39,38.39,38.388625592417064,2,PASS

@@ -1,0 +1,21 @@
+claim,computed,expected,status
+5.6 d=3 g=0.005 G1 decline,True,True,PASS
+5.6 d=3 g=0.01 G1 decline,True,True,PASS
+5.6 d=3 g=0.02 G1 decline,True,True,PASS
+5.6 d=3 g=.02 G1 optimum,Unlimited,Unlimited,PASS
+Table 5 d=1 best K range,"(5, 6)","(5, 6)",PASS
+Table 5 d=1.25 best K range,"(5, 5)","(5, 5)",PASS
+Table 5 d=1.5 best K range,"(5, 5)","(5, 5)",PASS
+Table 5 d=2 best K range,"(5, 5)","(5, 5)",PASS
+Table 5 d=3 best K range,"(3, 4)","(3, 4)",PASS
+5.6 G1 improvement count,11,11,PASS
+5.6 beta=1 simultaneous aggregate/G1 gains,8,8,PASS
+5.6 exit combinations,18,18,PASS
+5.6 finite exit optima,18,18,PASS
+5.6 alternative entry finite optima,9,9,PASS
+Table 7 archived estimate Whales 100,80,80,PASS
+Table 7 archived estimate Whales 200,67,67,PASS
+Table 7 archived estimate Whales 500,38,38,PASS
+Table 7 archived estimate Other paying 100,36,36,PASS
+Table 7 archived estimate Other paying 200,25,25,PASS
+Table 7 archived estimate Other paying 500,8,8,PASS

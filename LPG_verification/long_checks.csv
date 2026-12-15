@@ -1,0 +1,9 @@
+model,K,g,beta,function,seed,T,E,status
+A,5,0.01,0,rational,42,200,8,pass
+A,5,0.01,1,rational,42,200,8,pass
+A,None,0.01,0,rational,42,200,8,pass
+A,None,0.01,1,rational,42,200,8,pass
+D,5,0.01,0,rational,42,200,8,pass
+D,5,0.01,1,rational,42,200,8,pass
+D,None,0.01,0,rational,42,200,8,pass
+D,None,0.01,1,rational,42,200,8,pass

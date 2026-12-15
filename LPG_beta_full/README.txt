@@ -1,0 +1,1 @@
+880 new runs; combined with 495 original and 110 pilot runs. N0=200/lambda. Same seeds as main experiment. aggregate.py expects sibling LPG_AD and LPG_beta directories. combined.csv contains common fields; new_runs.csv contains full new summaries.

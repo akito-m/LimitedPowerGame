@@ -1,0 +1,11 @@
+figure,file,original_size,generated_size,pixel_equal
+1,basic_idea.pdf,480x320,481x320,False
+2,competitive_utility.pdf,648x440,648x440,False
+3,new_entrant_power_bound.pdf,504x274,504x274,False
+4,population_compensation.pdf,476x281,476x281,False
+5,rq1_gini.pdf,519x260,519x260,True
+6,rq2_group_retention.pdf,504x245,504x245,True
+7,rq2_age_retention.pdf,540x224,540x224,True
+8,rq3_revenue.pdf,476x245,476x245,True
+9,rq3_compensation.pdf,454x231,454x231,True
+10,long_behavior.pdf,576x224,576x224,True

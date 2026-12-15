@@ -1,0 +1,7 @@
+import pandas as pd,numpy as np,glob
+new=pd.read_csv('new_runs.csv'); old=pd.concat([pd.read_csv(p) for p in glob.glob('../LPG_AD/batch_*.csv')]); old=old[old.model=='A'].assign(beta=0); pilot=pd.read_csv('../LPG_beta/summary.csv'); pilot=pilot[pilot.beta.isin([.5,1])].assign(lam=.1,g=.01)
+cols=['lam','g','beta','K','rep','tier','entrants','person_turns','rmst','revenue','S4']; d=pd.concat([x[cols] for x in [old,pilot,new]],ignore_index=True); assert len(d)==7425 and not d.duplicated(cols[:6]).any(); assert np.allclose(d.revenue,(d.person_turns-d.entrants)*d.tier.map({1:1,2:.8,3:.6,4:.4,5:.2})); d.to_csv('combined.csv',index=False)
+rows=[]
+for (l,g,b),x in d.groupby(cols[:3]):
+ r=x.groupby('K').revenue.sum()/5; h=x[x.tier==1].groupby('K').rmst.mean(); z=x[x.tier==1].groupby('K').revenue.mean(); k=r.idxmax(); u='Unlimited'; a=x.groupby(['K','tier'])[['rmst','revenue']].mean(); joint=(a.loc[k]>a.loc[u]).all().all(); both=[j for j in r.index if h[j]>h[u] and z[j]>z[u] and r[j]>r[u]]; rows.append(dict(lam=l,g=g,beta=b,K=k,gain=100*(r[k]/r[u]-1),G1rmst=100*(h[k]/h[u]-1),G1rev=100*(z[k]/z[u]-1),G1bestK=h.idxmax(),G1bestGain=100*(h.max()/h[u]-1),joint=joint,both=' '.join(both)))
+s=pd.DataFrame(rows);s.to_csv('optima.csv',index=False); print(s.to_string(index=False)); print(s.groupby('beta')[['gain','G1rmst','G1rev','G1bestGain']].agg(['min','max']));print(s.groupby('beta').joint.sum())
